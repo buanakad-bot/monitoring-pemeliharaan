@@ -1,0 +1,1 @@
+import{t as e}from"./badge-D2SfMkhQ.js";import{a as t,r as n}from"./workflow-DQoZdDFx.js";import{t as r}from"./jsx-runtime-DsDUoChv.js";var i=r(),a={draft:`default`,diajukan:`warning`,diverifikasi:`info`,posted:`success`,ditolak:`danger`};function o({value:r}){let o=t(r);return(0,i.jsx)(e,{variant:a[o],children:n[o]})}export{o as t};

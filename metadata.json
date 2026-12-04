@@ -1,0 +1,6 @@
+{
+  "name": "Monitoring Pemeliharaan Kendaraan Dinas Perhubungan Provinsi Banten",
+  "description": "Monitoring pemeliharaan, anggaran, spare part, pajak tahunan, dan STNK 5 tahunan kendaraan dinas Dishub Provinsi Banten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1 @@
+import{t as e}from"./badge-D2SfMkhQ.js";import{s as t}from"./types-CmhL-TIZ.js";import{t as n}from"./jsx-runtime-DsDUoChv.js";var r=n(),i={belum:`default`,sebagian:`warning`,habis:`danger`,over:`danger`};function a({status:n}){return(0,r.jsx)(e,{variant:i[n],children:t[n]})}export{a as t};

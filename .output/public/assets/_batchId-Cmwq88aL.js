@@ -1,0 +1,1 @@
+import{Ut as e}from"./index-BGxzcn-D.js";import{t}from"./jsx-runtime-DsDUoChv.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as component};
